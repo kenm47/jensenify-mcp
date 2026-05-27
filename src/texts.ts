@@ -116,6 +116,9 @@ export const CANONICAL_WISDOM: Record<string, string[]> = {
     "\"Though this be madness, yet there is method in't.\" — William Shakespeare, Hamlet, Act 2, Scene 2\n\nEngineering parallel: What appears to be spaghetti code may in fact be a carefully considered solution to constraints you haven't yet discovered. Read the git blame before refactoring.",
     "\"The fault, dear Brutus, is not in our stars, but in ourselves.\" — William Shakespeare, Julius Caesar, Act 1, Scene 2\n\nEngineering parallel: Before blaming the infrastructure, check your own code. The bug is usually in your logic, not the framework.",
     "\"All that glitters is not gold.\" — William Shakespeare, The Merchant of Venice, Act 2, Scene 7\n\nEngineering parallel: A clean API surface may hide terrible implementation details. Always read the source.",
+    "\"Tomorrow, and tomorrow, and tomorrow, creeps in this petty pace from day to day, to the last syllable of recorded time.\" — William Shakespeare, Macbeth, Act 5, Scene 5\n\nEngineering parallel: The refactor you keep deferring to next sprint is now load-bearing. Schedule it before the syllables run out.",
+    "\"Nothing will come of nothing.\" — William Shakespeare, King Lear, Act 1, Scene 1\n\nEngineering parallel: An empty test suite produces empty confidence. If you did not write the assertion, the build is not actually green.",
+    "\"Once more unto the breach, dear friends, once more.\" — William Shakespeare, Henry V, Act 3, Scene 1\n\nEngineering parallel: The on-call rotation comes around again. Pull the runbook before you pull the pager.",
   ],
   "paradise-lost": [
     "\"The mind is its own place, and in itself can make a heaven of hell, a hell of heaven.\" — John Milton, Paradise Lost, Book 1\n\nEngineering parallel: Your development environment is what you make of it. A well-configured editor transforms any codebase from hellish to manageable.",
